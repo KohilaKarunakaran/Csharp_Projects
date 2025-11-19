@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">laskuri</string>
+    <string name="height">Pituus (cm)</string>
+    <string name="hint_height">Syötä pituus</string>
+    <string name="weight">Paino (kg)</string>
+    <string name="hint_weight">Syötä paino</string>
+    <string name="bmi">Painoindeksi</string>
+    <string name="adult">Olen aikuinen</string>
+    <string name="calculate">Laske</string>
+    <string name="bmi_result">BMI: %1$.2f</string>
+    <string name="error_message">Täytä kentät ja valitse Olen aikuinen</string>
+</resources>
